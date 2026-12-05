@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Abdelrahman Radwan, UT Dallas Business Analytics and AI student. Explore projects in applied AI, software engineering, and analytics.">
+<meta name="theme-color" content="#ffffff">
+<title>Abdelrahman Radwan | AI, Analytics &amp; Software</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="images/avatar.webp">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="brand" href="#top"><img class="avatar" src="images/avatar.webp" width="40" height="40" alt=""><span>Abdelrahman Radwan</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a></nav>
+  <a class="header-contact" href="#contact">Contact</a>
+</div></header>
+<main id="main">
+<section id="top" class="wrap hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status" aria-hidden="true"></span> UT Dallas · Business Analytics &amp; AI</p>
+    <h1 id="hero-title">Abdelrahman<br>Radwan<span>.</span></h1>
+    <p class="hero-role">Applied AI, software, and analytics.</p>
+    <p class="intro">I’m a first-year student who builds tools that help people find and use information. I’ve worked on résumé matching, lecture search, and football scouting, and I teach cloud and AI through student workshops.</p>
+    <div class="actions"><a class="button primary" href="#work">View my projects</a><a class="button secondary" id="download-resume" href="resume.pdf" download="Abdelrahman-Radwan-Resume.pdf">Download résumé</a><a class="resume-view" href="resume.pdf" target="_blank" rel="noopener">View PDF</a></div>
+  </div>
+  <figure class="hero-figure">
+    <div class="hero-image"><img src="images/event.webp" width="1100" height="1100" alt="Abdelrahman Radwan at the Microsoft LEAD Aspire event"></div>
+    <figcaption><span>Microsoft LEAD Aspire Day</span><span>Las Colinas, TX · 2026</span></figcaption>
+  </figure>
+</section>
+<div class="wrap"><dl class="metrics">
+  <div><dt>0.917</dt><dd>JobFit held-out F1</dd></div>
+  <div><dt>54</dt><dd>Scout AI automated tests</dd></div>
+  <div><dt>4.0<span> / 4.0</span></dt><dd>UT Dallas GPA</dd></div>
+</dl></div>
+
+<section id="work" class="wrap section" aria-labelledby="work-title">
+  <div class="section-heading"><div><p class="eyebrow">Independent projects &amp; team work</p><h2 id="work-title">Selected work</h2></div><p>Explore what I built, how I evaluated it, and what I contributed.</p></div>
+  <div class="projects">
+    <article class="project featured" id="jobfit">
+      <div class="project-visual jobfit-visual">
+        <a class="jobfit-screen" href="https://abdelrahmany-radwan.github.io/JobFit/" aria-label="Open JobFit website"><img src="images/jobfit.webp" width="990" height="1238" alt="JobFit interface showing a match score, supporting résumé evidence, and gaps to review" loading="lazy"></a>
+      </div>
+      <div class="project-copy"><p class="eyebrow">Natural language processing</p><h3><a href="https://abdelrahmany-radwan.github.io/JobFit/">JobFit</a></h3>
+      <p>A browser-based tool that compares a résumé with a job description, highlights the experience that supports each match, and flags requirements worth a closer look.</p>
+      <dl class="project-stat"><div><dt>0.788 to 0.917</dt><dd>Held-out F1 vs. keyword baseline</dd></div><div><dt>48</dt><dd>Labeled evaluation pairs</dd></div></dl>
+      <ul class="tags" aria-label="Technologies"><li>MiniLM</li><li>Transformers.js</li><li>PDF.js</li><li>GitHub Actions</li></ul>
+      <details><summary>How I built and tested it</summary><p>I combined MiniLM sentence embeddings with keyword matching, then linked each result to an excerpt from the résumé. I implemented browser-side PDF, DOCX, and TXT parsing and measured precision of 1.000 and accuracy of 0.900 on the held-out evaluation.</p></details></div>
+    </article>
+    <article class="project">
+      <a href="https://abdelrahmany-radwan.github.io/LectureLens/" class="project-visual lecture-visual" aria-label="Open LectureLens website">
+        <div class="demo-window"><div class="demo-label"><span>LectureLens</span><span>Retrieval benchmark</span></div><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="demo-bottom"><strong>40</strong><span>Labeled retrieval pairs</span></div></div>
+      </a>
+      <div class="project-copy"><p class="eyebrow">Speech recognition &amp; search</p><h3><a href="https://abdelrahmany-radwan.github.io/LectureLens/">LectureLens</a></h3>
+      <p>A browser-based lecture assistant that turns classroom audio into searchable transcripts and connects answers to the timestamp where the material was discussed.</p>
+      <ul class="tags" aria-label="Technologies"><li>Whisper</li><li>MiniLM</li><li>Web Workers</li><li>IndexedDB</li></ul>
+      <details><summary>How I built and tested it</summary><p>I ran speech recognition and retrieval in the browser and saved lecture data locally. The correct evidence ranked first on all 40 pairs in a held-out retrieval benchmark. Transcription word error rates were 8.0% on LibriSpeech and 30.3% on classroom audio.</p></details></div>
+    </article>
+    <article class="project">
+      <div class="project-visual scout-visual" aria-hidden="true">
+        <div class="pitch"><div class="pitch-line"></div><div class="pitch-circle"></div><div class="pitch-box left"></div><div class="pitch-box right"></div><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="pitch-label"><span>Scout AI</span><span>Full-stack football scouting</span></div>
+      </div>
+      <div class="project-copy"><p class="eyebrow">Full-stack engineering</p><h3>Scout AI</h3>
+      <p>A football scouting application that brings data from football-data.org into a React interface, backed by a Python API.</p>
+      <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>React</li><li>Tailwind CSS</li><li>Pytest</li></ul>
+      <details><summary>How I built and tested it</summary><p>I integrated the football-data.org API, added structured error handling, and wrote 54 automated Pytest tests for core workflows. I designed the architecture to support future Azure App Service deployment and LangChain features.</p></details></div>
+    </article>
+    <article class="project featured hatcher">
+      <div class="project-visual hatcher-visual"><img src="images/hatcher.webp" width="1320" height="743" alt="Concept rendering of the proposed Hatcher Station neighborhood with light rail, trees, sidewalks, and housing" loading="lazy"><span>Concept rendering</span></div>
+      <div class="project-copy"><p class="eyebrow">Jacobs mINiTERN · South Dallas</p><h3>Hatcher Station</h3>
+      <p>Our team proposed a more walkable neighborhood around the DART Green Line station, with safer crossings, shaded sidewalks, affordable housing, and space for local businesses.</p>
+      <dl class="project-stat"><div><dt>$29.9M</dt><dd>Concept budget</dd></div><div><dt>60</dt><dd>Homes proposed</dd></div></dl>
+      <details><summary>My contribution</summary><p>I presented the site’s strengths, weaknesses, opportunities, and threats, then explained four ways to control costs: map utilities early, coordinate excavation, use rain gardens for stormwater, and start with a pilot block. I also helped deliver the final presentation and Q&amp;A.</p></details></div>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="experience-bg section" aria-labelledby="experience-title">
+  <div class="wrap experience-layout">
+    <div class="experience-heading"><p class="eyebrow">Engineering, leadership &amp; customer work</p><h2 id="experience-title">Experience</h2><p>From supporting a school district’s network to presenting infrastructure trade-offs and teaching students how to build with AI.</p></div>
+    <div class="timeline">
+      <article><p class="date">Sep – Dec 2026</p><div><h3>Engineering mINiTERN</h3><p class="organization">Jacobs</p><p>Worked on a five-person team to develop a transit-oriented neighborhood concept. Presented site analysis, the cost strategy, and implementation trade-offs to the program audience.</p></div></article>
+      <article><p class="date">Jul 2026 – Present</p><div><h3>Microsoft Learn Student Ambassador</h3><p class="organization">Microsoft · Associate</p><p>Hosted hands-on sessions on Azure Files and Blob Storage and building a first AI agent with Microsoft Foundry. My first Azure session drew more than 30 live attendees.</p></div></article>
+      <article><p class="date">2026</p><div><h3>Adobe Student Ambassador</h3><p class="organization">Adobe</p><p>Created practical tutorials, demos, and social content to help peers use Adobe Creative Cloud for design and video editing.</p></div></article>
+      <article><p class="date">May – Jun 2026</p><div><h3>Artificial Intelligence Intern</h3><p class="organization">CodeAlpha</p><p>Built Python and AI project assignments from written requirements, tested outputs, fixed issues, and documented deliverables.</p></div></article>
+      <article><p class="date">Aug 2025 – Jan 2026</p><div><h3>Network Analyst Intern</h3><p class="organization">Nancy Watten Technology · Carrollton-Farmers Branch ISD</p><p>One of two Ranchview students selected. Configured Cisco equipment, helped troubleshoot VLAN and Chromebook connectivity issues, and translated district web-access requirements into two Python-based controls.</p></div></article>
+      <details class="other-experience"><summary>Additional experience and leadership</summary>
+        <div><h3>Pickleball Club Vice President</h3><p class="organization">Ranchview High School · 2025–2026</p><p>Coordinated 13 events for 43 active members, managing schedules, equipment, sign-ups, and court rotations.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap section about" aria-labelledby="about-title">
+  <div><p class="eyebrow">Education &amp; skills</p><h2 id="about-title">About me</h2><p>I’m based in Irving, Texas, and study Business Analytics and Artificial Intelligence at the University of Texas at Dallas. I enjoy building a working prototype, testing where it helps or falls short, and explaining the results in plain language.</p><p>I’m looking for Summer 2027 internships in software engineering, applied AI, and business or data analytics.</p><div class="education"><strong>The University of Texas at Dallas</strong><span>B.S. Business Analytics and Artificial Intelligence · Expected May 2030</span><span>GPA 4.0/4.0</span></div></div>
+  <div class="skills"><div><h3>Software</h3><p>Python, JavaScript, SQL, FastAPI, React, Git, GitHub Actions, Pytest</p></div><div><h3>AI &amp; analytics</h3><p>Semantic search, NLP, speech recognition, model evaluation, Pandas, Excel</p></div><div><h3>Cloud &amp; infrastructure</h3><p>Microsoft Foundry, Azure Storage, Azure App Service, Cisco networking</p></div></div>
+</section>
+
+<section id="contact" class="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">Summer 2027 internships</p><h2 id="contact-title">Let’s connect.</h2></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/ab-ramadan">LinkedIn</a><a class="button secondary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ayr.radwan%40gmail.com" target="_blank" rel="noopener">Email me</a><span class="email-address"><a href="mailto:ayr.radwan@gmail.com">ayr.radwan@gmail.com</a> <button type="button" id="copy-email">Copy email</button><span id="copy-status" role="status"></span></span></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>Abdelrahman Radwan</span><a href="#top">Back to top</a></div></footer>
+<script src="contact-download.js" defer></script>
+</body>
+</html>
